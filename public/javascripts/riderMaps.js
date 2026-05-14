@@ -17,7 +17,7 @@ if (navigator.geolocation) {
 const mapElement = document.getElementById("map");
 
 var driverMaps = new OlaMapsSDK.OlaMaps({
-    apiKey: "HTLvtpZpN9rLVIMYHAr0tcKw7Vvw0Y8sjoX0yutE",
+    apiKey: "your api key here",
 });
 
 var myMap = driverMaps.init({
