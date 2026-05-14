@@ -31,7 +31,7 @@ const form = document.getElementById("geocode-form");
 const mapElement = document.getElementById("map");
 
 const olaMaps = new OlaMapsSDK.OlaMaps({
-  apiKey: "HTLvtpZpN9rLVIMYHAr0tcKw7Vvw0Y8sjoX0yutE",
+  apiKey: "Add you api key here ",
 });
 
 var myMap = olaMaps.init({
