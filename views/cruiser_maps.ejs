@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <link href="/OlaMapsWebSDK/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/stylesheets/map.css">
+    <title>Maps</title>
+</head>
+<body>
+
+
+
+        <nav>
+          <ul class="list-bar">
+            <li><a href="#">Campus Cruiser</a></li>
+            <li></li>
+            <li>
+              <ul class="right-side">
+                <li><a href="#">My-profile</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        
+        <div class="bg-1">
+            
+            <div class="main_box">  
+
+
+          <div class="container">
+            <input type="radio" name="input-1" id="input-1">
+            <input type="radio" name="input-1" id="input-2">
+            <div class="flex">
+              <label class="inner-flex flex-1" for="input-1">
+                <img src="https://www.uber-assets.com/image/upload/v1542252540/assets/6d/87af17-3970-4d01-8936-1b0ba102ea6e/original/car-front-outlined.svg" alt="Car" aria-hidden="true">
+                <span>Ride</span>
+              </label>
+              <label class="inner-flex flex-2" for="input-2">
+                <img src="https://www.uber-assets.com/image/upload/v1558389718/assets/8e/33c8c0-f7e9-467c-924b-c70232943a47/original/Earn-filled.svg" alt="Earn" aria-hidden="true">
+                <span>Drive</span>
+              </label>
+        
+              <div class="breaker"></div>
+            </div>
+            <div class="content">
+              <div class="content-1">
+                <h2 class="text">
+                  Request a ride now
+                </h2>
+
+                <form id="geocode-form">
+                <div>
+                  <input type="text" name="start-loc" id="start" placeholder="Enter start location">
+                  <input type="text" name="drp-loc" id="drop" placeholder="Enter destination">
+                </div>
+                <div>
+                  <button type="submit">Broadcast route</button>
+                  <button type="button" id="get-location">Get rider's loaction</button>
+                </div>
+              </div>
+            </form>
+            <div class="content-2">
+                <h2 class="text">
+                    Offer bike rides around <br>
+                    campus, and get paid!
+                  </h2>
+                  
+                <p>Drive on the platform with the largest network of active College drivers.</p><br>
+                <a href="/register" class="register_btn" >Sign up to drive</a><br>
+                <a href="#" id="link">Learn more about driving </a>
+                <div class="underline">
+                  <div class="expansion"></div>
+                </div>
+              </div>
+            </div>
+            <div id="map"></div>
+          </div>
+        </div>
+    
+
+
+    </div>
+    <script src="/OlaMapsWebSDK/olamaps-js-sdk.umd.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script  src="/javascripts/maps.js"></script>
+    <script>
+     
+    </script>
+    <!-- <script src="/javascripts/socket_client.js"></script> -->
+</body>
+</html>
